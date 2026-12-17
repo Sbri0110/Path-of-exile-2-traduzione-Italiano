@@ -36,7 +36,10 @@ public static class ControlloAggiornamenti
             if (resp.StatusCode == HttpStatusCode.NotFound)
                 return new EsitoAggiornamento { Esito = EsitoControllo.NessunaRelease };
             if (!resp.IsSuccessStatusCode)
+            {
+                Registro.Scrivi($"aggiornamenti: HTTP {(int)resp.StatusCode}");
                 return new EsitoAggiornamento { Esito = EsitoControllo.ErroreRete };
+            }
             using var doc = JsonDocument.Parse(await resp.Content.ReadAsStringAsync(ct));
             var tag = doc.RootElement.TryGetProperty("tag_name", out var t) ? t.GetString() ?? "" : "";
             var pagina = doc.RootElement.TryGetProperty("html_url", out var h) ? h.GetString() : null;
@@ -46,8 +49,10 @@ public static class ControlloAggiornamenti
                 return new EsitoAggiornamento { Esito = EsitoControllo.NuovaVersione, NuovaVersione = ultima, Pagina = pagina, Note = note };
             return new EsitoAggiornamento { Esito = EsitoControllo.Aggiornato, NuovaVersione = ultima, Pagina = pagina };
         }
-        catch
+        catch (Exception ex)
         {
+            Registro.Scrivi("aggiornamenti: errore " + ex.GetType().Name + ": " + ex.Message
+                + (ex.InnerException != null ? " / " + ex.InnerException.Message : ""));
             return new EsitoAggiornamento { Esito = EsitoControllo.ErroreRete };
         }
     }

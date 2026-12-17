@@ -124,6 +124,12 @@ public static class RilevatoreGioco
         return null;
     }
 
+    // Nomi esatti dei processi del gioco (NON prefisso: il programma stesso si chiama PathOfExile2TraduzioneItaliana.exe!)
+    private static readonly HashSet<string> ProcessiGioco = new(StringComparer.OrdinalIgnoreCase)
+    {
+        "PathOfExile", "PathOfExile_x64", "PathOfExileSteam", "PathOfExile_x64Steam"
+    };
+
     /// <summary>Vero se un processo di Path of Exile 2 è in esecuzione.</summary>
     public static bool GiocoInEsecuzione()
     {
@@ -133,7 +139,7 @@ public static class RilevatoreGioco
             {
                 try
                 {
-                    if (p.ProcessName.StartsWith("PathOfExile", StringComparison.OrdinalIgnoreCase)) return true;
+                    if (p.Id != Environment.ProcessId && ProcessiGioco.Contains(p.ProcessName)) return true;
                 }
                 catch { }
                 finally { p.Dispose(); }

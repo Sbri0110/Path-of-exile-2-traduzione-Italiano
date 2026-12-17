@@ -336,7 +336,30 @@ public partial class MainWindow : Window
         {
             ImpostaOccupato(false);
             await RilevaAsync();
+            RilasciaMemoria();
         }
+    }
+
+    [System.Runtime.InteropServices.DllImport("kernel32.dll")]
+    private static extern bool SetProcessWorkingSetSize(IntPtr hProcess, IntPtr min, IntPtr max);
+
+    [System.Runtime.InteropServices.DllImport("kernel32.dll")]
+    private static extern IntPtr GetCurrentProcess();
+
+    /// <summary>Dopo il patching l'indice (148 MB + percorsi) resta in memoria: lo si restituisce al sistema.</summary>
+    private static void RilasciaMemoria()
+    {
+        try
+        {
+            var prima = GC.GetTotalMemory(false);
+            GC.Collect();
+            GC.WaitForPendingFinalizers();
+            GC.Collect();
+            var dopo = GC.GetTotalMemory(false);
+            try { SetProcessWorkingSetSize(GetCurrentProcess(), new IntPtr(-1), new IntPtr(-1)); } catch { }
+            Registro.Scrivi($"memoria: heap {prima / 1048576} MB -> {dopo / 1048576} MB");
+        }
+        catch { }
     }
 
     private void Progresso(int fatti)
@@ -398,6 +421,7 @@ public partial class MainWindow : Window
             {
                 ImpostaOccupato(false);
                 await RilevaAsync();
+                RilasciaMemoria();
             }
             return;
         }
