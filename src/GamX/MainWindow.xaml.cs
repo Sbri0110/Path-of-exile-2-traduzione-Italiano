@@ -122,6 +122,9 @@ public partial class MainWindow : Window
                 _gioco = finto; _applicata = false; _backupValido = false; _buildCompatibile = true;
                 _messaggioEsito = "Errore durante l'applicazione: accesso negato al file.";
                 break;
+            case "esecuzione":
+                _gioco = finto; _applicata = true; _backupValido = true; _buildCompatibile = true; _inEsecuzione = true;
+                break;
             case "avviso":
                 _gioco = finto; _applicata = false; _backupValido = true; _buildCompatibile = true;
                 break;

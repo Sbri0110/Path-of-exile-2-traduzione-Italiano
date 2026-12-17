@@ -12,18 +12,18 @@
 
 - **Trova il gioco** da solo: Steam (librerie di Steam) o client standalone (`Content.ggpk`), con scelta manuale come riserva
 - **Controlla la build** del gioco e avvisa se non è tra quelle verificate
-- **Applica la traduzione** (1.131 file) in pochi secondi, creando prima una copia di sicurezza dell'indice originale
+- **Applica la traduzione** (1.132 file) in pochi secondi, creando prima una copia di sicurezza dell'indice originale
 - **Rimuove la traduzione** rimettendo i file originali (spagnolo); se la copia non c'è, apre la Verifica integrità di Steam
 - **Controlla gli aggiornamenti** su GitHub Releases
 - **Registro** delle operazioni in `registro.txt`
 
 ## Come si usa
 
-1. Scarica `PathOfExile2TraduzioneItaliana-v1.0.0.zip` dall'ultima [Release](../../releases) ed estrailo dove vuoi.
+1. Scarica `PathOfExile2TraduzioneItaliana-v1.0.1.zip` dall'ultima [Release](../../releases) ed estrailo dove vuoi.
 2. Chiudi il gioco e avvia `PathOfExile2TraduzioneItaliana.exe`. Se Windows SmartScreen avvisa che il programma viene da internet, premi «Ulteriori informazioni» → «Esegui comunque».
 3. Al primo avvio leggi l'avviso, spunta «Ho letto e accetto» e premi **Continua**.
 4. Controlla il gioco trovato: se non è quello giusto, usa «Cambia cartella…» e indica `Bundles2\_.index.bin` (Steam) oppure `Content.ggpk` (client standalone).
-5. Premi **Applica traduzione**: in pochi secondi compare «Fatto: 1131 file sostituiti».
+5. Premi **Applica traduzione**: in pochi secondi compare «Fatto: 1132 file sostituiti».
 6. Avvia il gioco, apri le opzioni e scegli la lingua **Español**: al suo posto leggerai l'italiano.
 
 ![Avviso al primo avvio](docs/avviso.png)
