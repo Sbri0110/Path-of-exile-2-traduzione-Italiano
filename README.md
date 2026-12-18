@@ -19,7 +19,7 @@
 
 ## Come si usa
 
-1. Scarica `PathOfExile2TraduzioneItaliana-v1.1.1.zip` dall'ultima [Release](../../releases) ed estrailo dove vuoi.
+1. Scarica `PathOfExile2TraduzioneItaliana-v1.1.2.zip` dall'ultima [Release](../../releases) ed estrailo dove vuoi.
 2. Chiudi il gioco e avvia `PathOfExile2TraduzioneItaliana.exe`. Se Windows SmartScreen avvisa che il programma viene da internet, premi «Ulteriori informazioni» → «Esegui comunque».
 3. Al primo avvio leggi l'avviso, spunta «Ho letto e accetto» e premi **Continua**.
 4. Controlla il gioco trovato: se non è quello giusto, usa «Cambia cartella…» e indica `Bundles2\_.index.bin` (Steam) oppure `Content.ggpk` (client standalone).
