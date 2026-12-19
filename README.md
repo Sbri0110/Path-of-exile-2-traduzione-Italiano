@@ -12,18 +12,18 @@
 
 - **Trova il gioco** da solo: Steam (librerie di Steam) o client standalone (`Content.ggpk`), con scelta manuale come riserva
 - **Controlla la build** del gioco e avvisa se non è tra quelle verificate
-- **Applica la traduzione** (1.132 file) in pochi secondi, creando prima una copia di sicurezza dell'indice originale
+- **Applica la traduzione** (1.136 file) in pochi secondi, creando prima una copia di sicurezza dell'indice originale
 - **Rimuove la traduzione** rimettendo i file originali (spagnolo); se la copia non c'è, apre la Verifica integrità di Steam
 - **Controlla gli aggiornamenti** su GitHub Releases
 - **Registro** delle operazioni in `registro.txt`
 
 ## Come si usa
 
-1. Scarica `PathOfExile2TraduzioneItaliana-v1.1.4.zip` dall'ultima [Release](../../releases) ed estrailo dove vuoi.
+1. Scarica `PathOfExile2TraduzioneItaliana-v1.1.5.zip` dall'ultima [Release](../../releases) ed estrailo dove vuoi.
 2. Chiudi il gioco e avvia `PathOfExile2TraduzioneItaliana.exe`. Se Windows SmartScreen avvisa che il programma viene da internet, premi «Ulteriori informazioni» → «Esegui comunque».
 3. Al primo avvio leggi l'avviso, spunta «Ho letto e accetto» e premi **Continua**.
 4. Controlla il gioco trovato: se non è quello giusto, usa «Cambia cartella…» e indica `Bundles2\_.index.bin` (Steam) oppure `Content.ggpk` (client standalone).
-5. Premi **Applica traduzione**: in pochi secondi compare «Fatto: 1132 file sostituiti».
+5. Premi **Applica traduzione**: in pochi secondi compare «Fatto: 1136 file sostituiti».
 6. Avvia il gioco, apri le opzioni e scegli la lingua **Español**: al suo posto leggerai l'italiano.
 
 ![Avviso al primo avvio](docs/avviso.png)
@@ -45,7 +45,8 @@ Se il gioco è in esecuzione, GamX lo segnala e aspetta: chiudi Path of Exile 2 
 - **Edizione Completa**: interfaccia, missioni, dialoghi, abilità, descrizioni, oggetti, negozio e altro — circa il 99% del testo del gioco
 - Restano in inglese, di proposito, i nomi di oggetti, gemme e valute (servono per trade e ricerca)
 - Base: traduzione italiana v43b del **13/12/2026** di **Dungeon Raiders** e **ReVoGaming**, completata e aggiornata al build **1.0.0c** (17/12/2026)
-- Build verificate: `27434897`, `27464856`
+- I nomi di mostri e boss restano in spagnolo, come nel gioco originale (evita un crash nell'area «Le Camere Nere»)
+- Build verificate: `27434897`, `27464856`, `27491293`
 
 ## Requisiti
 
