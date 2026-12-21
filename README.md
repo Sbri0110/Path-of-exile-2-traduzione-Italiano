@@ -19,7 +19,7 @@
 
 ## Come si usa
 
-1. Scarica `PathOfExile2TraduzioneItaliana-v1.1.5.zip` dall'ultima [Release](../../releases) ed estrailo dove vuoi.
+1. Scarica `PathOfExile2TraduzioneItaliana-v1.1.6.zip` dall'ultima [Release](../../releases) ed estrailo dove vuoi.
 2. Chiudi il gioco e avvia `PathOfExile2TraduzioneItaliana.exe`. Se Windows SmartScreen avvisa che il programma viene da internet, premi «Ulteriori informazioni» → «Esegui comunque».
 3. Al primo avvio leggi l'avviso, spunta «Ho letto e accetto» e premi **Continua**.
 4. Controlla il gioco trovato: se non è quello giusto, usa «Cambia cartella…» e indica `Bundles2\_.index.bin` (Steam) oppure `Content.ggpk` (client standalone).
@@ -45,7 +45,7 @@ Se il gioco è in esecuzione, GamX lo segnala e aspetta: chiudi Path of Exile 2 
 - **Edizione Completa**: interfaccia, missioni, dialoghi, abilità, descrizioni, oggetti, negozio e altro — circa il 99% del testo del gioco
 - Restano in inglese, di proposito, i nomi di oggetti, gemme e valute (servono per trade e ricerca)
 - Base: traduzione italiana v43b del **13/12/2026** di **Dungeon Raiders** e **ReVoGaming**, completata e aggiornata al build **1.0.0c** (17/12/2026)
-- I nomi di mostri e boss restano in spagnolo, come nel gioco originale (evita un crash nell'area «Le Camere Nere»)
+- I nomi di mostri, boss e modificatori restano in spagnolo, come nel gioco originale (evitano crash in alcune aree)
 - Build verificate: `27434897`, `27464856`, `27491293`
 
 ## Requisiti
